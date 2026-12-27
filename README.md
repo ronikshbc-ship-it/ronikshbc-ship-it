@@ -7,11 +7,9 @@ Welcome to my GitHub profile!
 I am an Environmental Science and GIS Researcher with an MSc in Environmental Science and Management from **Pokhara University, Nepal**.
 
 My work focuses on applying geospatial technologies and environmental science to understand environmental challenges and support sustainable development.
-## Skill and Tools
-ArcGIS Pro QGIS Erdas Imagine Google Earth Engine python r MATLAB SPSS
-### 🔬 Research Interests and Skills
+### 🛠️ Skills and Tools
 
-![GIS](https://img.shields.io/badge/GIS-2E7D32?style=flat-square) ![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-6A1B9A?style=flat-square) ![Flood Risk](https://img.shields.io/badge/Flood_Risk-0277BD?style=flat-square) ![Hydrology](https://img.shields.io/badge/Hydrology-00838F?style=flat-square) ![ArcGIS](https://img.shields.io/badge/ArcGIS-1565C0?style=flat-square) ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square)
+<p><picture><img alt="GIS Mapping" src="https://img.shields.io/badge/GIS_Mapping-2E7D32?style=flat-square"></picture> <picture><img alt="Remote Sensing" src="https://img.shields.io/badge/Remote_Sensing-6A1B9A?style=flat-square"></picture> <picture><img alt="Spatial Analysis" src="https://img.shields.io/badge/Spatial_Analysis-7B1FA2?style=flat-square"></picture> <picture><img alt="Terrain Analysis" src="https://img.shields.io/badge/Terrain_Analysis-5D4037?style=flat-square"></picture> <picture><img alt="Flood Risk" src="https://img.shields.io/badge/Flood_Risk-0277BD?style=flat-square"></picture> <picture><img alt="Scientific Writing" src="https://img.shields.io/badge/Scientific_Writing-455A64?style=flat-square"></picture> <picture><img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-1565C0?style=flat-square"></picture> <picture><img alt="QGIS" src="https://img.shields.io/badge/QGIS-589632?style=flat-square"></picture> <picture><img alt="JOSM" src="https://img.shields.io/badge/JOSM-00838F?style=flat-square"></picture> <picture><img alt="GPS" src="https://img.shields.io/badge/GPS-D84315?style=flat-square"></picture> <picture><img alt="SW Maps" src="https://img.shields.io/badge/SW_Maps-F9A825?style=flat-square"></picture></p>
 
 ### 📄 Publication
 Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
