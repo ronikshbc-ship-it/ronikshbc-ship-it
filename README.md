@@ -65,40 +65,14 @@ I am open to **research collaboration and PhD opportunities**.
 **1. Enhancing Capacity for Sustainable Management of Forests, Land and Biodiversity in the Eastern Hills (FLB Eastern Hills):** baseline update, `Client: MoTFE` `Funded: GEF` `Implemented: FAO`<br>
 **2. Allometric Equations (Volume and Biomass) for Nine Tree Species of Bagmati Province**, `Client: FRTC` `Funded: World Bank`<br>
 -Field surveys, GIS and spatial analysis, biomass sampling and allometric modelling, stakeholder coordination, QA/QC and project reporting.
-#### Environmental GIS Officer
-**Platform Engineering Consultancy Pvt. Ltd.** · Kathmandu · *4 Feb – 15 Oct 2024*
 
-📌 **Main work:** GIS mapping for IEE, EIA and other environmental studies
+#### **Environmental GIS Officer**, **Platform Engineering Consultancy Pvt. Ltd.** · Kathmandu · *4 Feb – 15 Oct 2024*
+ **Main work:** GIS mapping for IEE, EIA and other environmental studies<br>
+-GIS spatial analysis (ArcGIS, QGIS), environmental mapping, GPS field surveys, risk assessment and technical reporting.
 
-- Performed spatial analysis, mapping and database management in ArcGIS and QGIS
-- Prepared environmental maps, thematic layers and technical reports
-- Supported GPS field surveys, environmental planning and risk assessment
-
-### Field Enumerator
-**Yachiyo Engineering Co., Ltd.** · Lalitpur · *Aug – Sep 2023*
-
-📌 **Main project:** Solid Waste Management survey with Lalitpur Metropolitan City
-
-- Collected transfer station, dumping site and GPS point data
-- Worked with multidisciplinary teams to integrate municipal data and assist reporting
-
-### Environmental Officer
-**Rajdevi Engineering Consultant (P) Ltd.** · Kathmandu · *4 Jan – 9 Jun 2023*
-
-📌 **Main project:** Allometric Equations for Major Species of Lumbini Province, with FRTC Nepal
-
-- Carried out tree inventory, GIS mapping, data analysis and volumetric analysis of disc samples
-- Conducted socio-economic surveys, focus group discussions and KIIs
-- Facilitated environmental awareness programmes and monitored field safety
-
-### GIS Officer
-**NAXA Pvt. Ltd.** · Kathmandu · *Aug 2019 – Aug 2021*
-
-📌 **Main projects:** Humanitarian open space mapping; web and mobile GIS platforms; OpenStreetMap community mapping
-
-- Developed GIS databases and produced land use, slope, aspect, vulnerability and risk maps
-- Supported disaster management, health and tourism information systems for government and municipalities
-- Led OSM digitization and community mapping in remote districts
+#### **Field Enumerator**, **Yachiyo Engineering Co., Ltd.** (Tokyo, Japan) · Work location: Lalitpur, Nepal · *Aug – Sep 2023*
+**Main project:** Survey on Solid Waste Management in Nepal<br>
+Collected transfer station and dumping site data, GPS points, and reporting support.
 
 ### 🎓 **Education**<br>
 - **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
