@@ -161,12 +161,16 @@ I am open to **research collaboration and PhD opportunities**.
 
 </details>
    
-### 🔗 Connect With Me
+#### 🔗 Connect With Me
+- 📧 Email: [ronikshbc@gmail.com](mailto:ronikshbc@gmail.com)
+- 💼 LinkedIn: [in/env-roniksh-b-c-977177118](https://www.linkedin.com/in/env-roniksh-b-c-977177118/)
+- 🆔 ORCID: [0009-0008-5861-6517](https://orcid.org/0009-0008-5861-6517)
+- 📺 YouTube: [@Ronikshbc](https://www.youtube.com/@Ronikshbc)
+- 👥 Facebook: [roniksh.budhathoki](https://www.facebook.com/roniksh.budhathoki)
+- 🐙 GitHub: [@ronikshbc-ship-it](https://github.com/ronikshbc-ship-it)
+- 📍Location: Kathmandu, Nepal
 
-- GitHub: [@ronikshbc-ship-it](https://github.com/ronikshbc-ship-it)
-- ORCID: [0009-0008-5861-6517](https://orcid.org/0009-0008-5861-6517)
-- Location: Kathmandu, Nepal
-
+⭐ Thank you for visiting my profile. I welcome academic networking and research collaboration!
 ---
 
 ⭐ Thank you for visiting my profile. I welcome academic networking and research collaboration!
