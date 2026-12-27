@@ -3,11 +3,17 @@ Welcome to my GitHub profile!
 I am an **Environmental Science and GIS Researcher** from Nepal with an MSc in Environmental Science and Management. I apply **GIS and remote sensing** to flood risk, disaster resilience, and environmental challenges to support sustainable development.
 I am open to **research collaboration and PhD opportunities**.
 
-### 🛠️ **Skills and Tools**<br>
+#### 🛠️ **Skills and Tools**<br>
 
+<details>
+<summary><b>👉 Click to view Skills and Tools</b></summary>
+  
 ![ArcGIS Desktop](https://img.shields.io/badge/ArcGIS_Desktop-2F65BB?style=flat-square) ![QGIS](https://img.shields.io/badge/QGIS-66953F?style=flat-square) ![HEC-RAS](https://img.shields.io/badge/HEC--RAS-3374B7?style=flat-square) ![Inkscape](https://img.shields.io/badge/Inkscape-333333?style=flat-square) ![iMovie](https://img.shields.io/badge/iMovie-622093?style=flat-square) ![GPS](https://img.shields.io/badge/GPS-C94F29?style=flat-square) ![Drone](https://img.shields.io/badge/Drone-3A808D?style=flat-square) ![Range Finder](https://img.shields.io/badge/Range_Finder-426729?style=flat-square) ![Clinometer](https://img.shields.io/badge/Clinometer-5A4038?style=flat-square) ![Compass](https://img.shields.io/badge/Compass-485961?style=flat-square) ![Data Analysis](https://img.shields.io/badge/Data_Analysis-2B338D?style=flat-square) ![Proposal Writing](https://img.shields.io/badge/Proposal_Writing-9E2657?style=flat-square) ![Reporting](https://img.shields.io/badge/Reporting-2C675A?style=flat-square) ![Project Management](https://img.shields.io/badge/Project_Management-B73830?style=flat-square)
 
-### 📚 **Publication**<br>
+</details>
+
+#### 📚 **Publication**<br>
+
 - **Article:** Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
 
 **My contribution:** Software and data curation
@@ -43,8 +49,11 @@ I am open to **research collaboration and PhD opportunities**.
 
 </details>
 
-### 🗺️ **Technical Reports (co-author)**<br>
+#### 🗺️ **Technical Reports (co-author)**<br>
 
+<details>
+<summary><b>👉 Click to view Technical Report</b></summary>
+  
 **My contribution:** ![Software](https://img.shields.io/badge/Software-2F65BB?style=flat-square) ![Data Curation](https://img.shields.io/badge/Data_Curation-2C675A?style=flat-square)
 
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., **Budhathoki, R.**, & Tiwari, S. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Bhimeshwor Municipality*. International Organization for Migration.  
@@ -59,7 +68,12 @@ I am open to **research collaboration and PhD opportunities**.
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration.  
   [👁️ View](https://publications.iom.int/books/updated-report-83-open-spaces-identified-humanitarian-purposes-kathmandu-valley) · [📄 PDF](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
 
+</details>
+
 ### 💼 **Work Experience**<br>
+<details>
+<summary><b>👉 Click to view work experience</b></summary>
+  
 #### **Environmental and GIS Safeguard Officer**, **National Consult Nepal (P) Ltd.** · Kathmandu · *15 Jan – 10 Jul 2025*
 **Main projects**<br>
 **1. Enhancing Capacity for Sustainable Management of Forests, Land and Biodiversity in the Eastern Hills (FLB Eastern Hills):** baseline update, `Client: MoTFE` `Funded: GEF` `Implemented: FAO`<br>
@@ -82,7 +96,10 @@ I am open to **research collaboration and PhD opportunities**.
 **Main projects:** Humanitarian open space mapping; web and mobile GIS platforms; OpenStreetMap community mapping<br>
 -GIS database development, thematic and risk mapping, web GIS support, OSM digitization and technical reporting.
 
-### 🎓 **Education**<br>
+</details>
+
+#### 🎓 **Education**<br>
+
 - **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
 - **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*<br>
 
@@ -90,18 +107,22 @@ I am open to **research collaboration and PhD opportunities**.
 
 - **Higher Secondary Education (+2), Science** (2014), D.A.V. College, Jawalakhel, Lalitpur, Higher Secondary Education Board, Nepal.<br>
 
-### ✍️ **Training and Seminars**<br>
 
+#### ✍️ **Training and Seminars**<br>
+<details> 
+<summary><b>👉 Click to view Training and Seminars</b></summary>
+  
 - Digital Media & Artificial Intelligence (AI) Basic Training (E-Certificate), National Foundation for Development of Indigenous Nationalities (NFDIN), Government of Nepal, Sanepa, Lalitpur, Nepal (4–9 December 2026)
 - Mastering AI with Effective Prompt Engineering (2 hours), National Academy of Vocational Training (NAVT), Government of Nepal, Bhaisepati, Lalitpur, Nepal (17 November 2026)
 - Strategic Planning (Log Frame) and Conflict Management (6 days), Institute of Cultural Affairs (ICA), Nepal (19–25 August 2023)
 - Composting, Vermicomposting, and Rooftop Farming Management (1 day), Nature Conservation and Sustainable Development Society (NCDS), Kathmandu, Nepal (7 August 2018)
 - Diploma in Computer Course (6 months), NCDT Computer Institute, Rukum West, Nepal (15 February – 16 August 2010)
 
-### 🏆 **Awards and Achievements**<br>
+</details>
 
-**Research Grant and Scholarships**
+#### 🏆 **Awards and Achievements**<br>
 
+**Research Grants and Scholarships**
 - 🔬 NAST-KVDA Urban Ecosystem-based Adaptation (EbA) Research Grant, Nepal Academy of Science and Technology (NAST), 2025
 - 🎓 Merit-Based Higher Education Study Scholarship, University Grants Commission (UGC), Nepal, 2022
 - 🎓 Merit-Based Free Scholarship Program, Tribhuvan University, Nepal, 2015
@@ -116,23 +137,29 @@ I am open to **research collaboration and PhD opportunities**.
 - 🥈 Second Prize, District-Level Inter-Secondary School Essay Competition on World Food Day, District Agricultural Development Office, Rukum West, 2012
 - 🥇 First Prize, Best Listener Competition, Child Workers in Nepal Concerned Centre (CWIN), Rukum West, 2008
 
-### 🤝 **Volunteer Experience and Leadership**<br>
+#### 🤝 **Volunteer Experience and Leadership**<br>
 
+<details>
+<summary><b>👉 Click to view Volunteer Experience and Leadership</b></summary>
+  
 - 👁️ **Volunteer**, Child Eye Care Camp, B.P. Eye Foundation, Maharajganj, Kathmandu, Nepal (25–26 [month] 2067 BS)  
   Assisted with child registration, guided participants through the camp process, and maintained orderly queues to manage participant flow.
 - 🐸 **District Representative**, Rukum West (one year)  
   Supported citizen science initiatives, biodiversity documentation, and environmental awareness activities.
 
+</details>
+
 #### 📜 **Participation**<br>
 
+<details> 
+<summary><b>👉 Click to view Participation</b></summary>
+  
 - 🌍 “Rise for Climate” campaign promoting climate awareness and youth engagement, Nepalese Youth Climate Action (NYCA), 2018
 - ♻️ STEM Guinness World Record Attempt to create “The Dead Sea Map” using the highest number of plastic bags, STEM Foundation Nepal, 2018
 - 🔎 “Croaking Monsoon 2020: A Citizen Science Approach to Explore Diversity of Frogs in Nepal,” ENPROSC, CARON, GGIC, and WCN, 2020
 
-### 🌍 Academic and Professional Goals
-
-Interested in international research collaboration and PhD opportunities in GIS, Remote Sensing, Flood Risk Assessment and Environmental Modelling.
-
+</details>
+   
 ### 🔗 Connect With Me
 
 - GitHub: [@ronikshbc-ship-it](https://github.com/ronikshbc-ship-it)
