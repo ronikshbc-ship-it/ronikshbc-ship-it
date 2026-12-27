@@ -72,7 +72,15 @@ I am open to **research collaboration and PhD opportunities**.
 
 #### **Field Enumerator**, **Yachiyo Engineering Co., Ltd.** (Tokyo, Japan) · Work location: Lalitpur, Nepal · *Aug – Sep 2023*
 **Main project:** Survey on Solid Waste Management in Nepal<br>
-Collected transfer station and dumping site data, GPS points, and reporting support.
+-Collected transfer station and dumping site data, GPS points, and reporting support.
+
+#### **Environmental Officer**, **Rajdevi Engineering Consultant (P) Ltd.** · *ISO 9001:2015 Certified Company*, Kathmandu, Nepal· *4 Jan – 9 Jun 2023*
+**Main project:** Preparation of Allometric Equation of Major Species of Lumbini Province, Forest Research and Training Center (FRTC), Nepal<br>
+-Forest inventory, tree enumeration, GIS mapping, data and volumetric analysis, socio-economic surveys and environmental awareness programmes.
+
+#### **GIS Officer**, **NAXA Pvt. Ltd.**, Kathmandu, Nepal· *Aug 2019 – Aug 2021*
+**Main projects:** Humanitarian open space mapping; web and mobile GIS platforms; OpenStreetMap community mapping<br>
+-GIS database development, thematic and risk mapping, web GIS support, OSM digitization and technical reporting.
 
 ### 🎓 **Education**<br>
 - **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
