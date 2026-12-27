@@ -43,6 +43,15 @@ I am open to **research collaboration and PhD opportunities**.
 <p><i>Source: Parajuli et al. (2020), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</i></p>
 
 </details>
+Technical Reports<br>
+
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Budhathoki, R., & Tiwari, S. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Bhimeshwor Municipality*. International Organization for Migration. [📄 View report (PDF)](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_Bhimeshwor.pdf)
+
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., Budhathoki, R., & Neupane, M. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Gosainkunda Rural Municipality*. International Organization for Migration. [📄 View report (PDF)](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_GosaikundaRuralMunicipality.pdf)
+
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., Budhathoki, R., & Neupane, M. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Neelakantha Municipality*. International Organization for Migration. [📄 View report](https://reliefweb.int/report/nepal/report-identification-and-geographical-information-system-gis-mapping-open-spaces-1)
+
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., Budhathoki, R., . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration. [📄 View report (PDF)](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
 
 ### 🎓 Education
 **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
