@@ -8,7 +8,7 @@ I am open to **research collaboration and PhD opportunities**.
 <p><b>GIS and Remote Sensing:</b> <picture><img alt="Image Classification" src="https://img.shields.io/badge/Supervised_and_Unsupervised_Classification-7B1FA2?style=flat-square"></picture> <picture><img alt="Digitization" src="https://img.shields.io/badge/Satellite_Image_Digitization-283593?style=flat-square"></picture> <picture><img alt="Cartography" src="https://img.shields.io/badge/Cartography-5D4037?style=flat-square"></picture> <picture><img alt="GPS and Drone Survey" src="https://img.shields.io/badge/GPS_and_Drone_Data_Collection-D84315?style=flat-square"></picture> <picture><img alt="Web and Mobile GIS" src="https://img.shields.io/badge/Web_and_Mobile_GIS-00838F?style=flat-square"></picture> <picture><img alt="Community Mapping" src="https://img.shields.io/badge/Community_Mapping-33691E?style=flat-square"></picture></p>
 <p><b>Research and Assessment:</b> <picture><img alt="Flood and Disaster Risk Mapping" src="https://img.shields.io/badge/Flood_and_Disaster_Risk_Mapping-C62828?style=flat-square"></picture> <picture><img alt="IEE and EIA" src="https://img.shields.io/badge/IEE%2FEIA_Spatial_Analysis-00695C?style=flat-square"></picture> <picture><img alt="Forest Inventory" src="https://img.shields.io/badge/Forest_Inventory_and_Allometry-1B5E20?style=flat-square"></picture> <picture><img alt="Socio-economic Surveys" src="https://img.shields.io/badge/Socio--economic_Surveys-AD1457?style=flat-square"></picture> <picture><img alt="Technical Reporting" src="https://img.shields.io/badge/Technical_Reporting-455A64?style=flat-square"></picture></p>
 
-### 📚 Publication<br>
+### 📚 **Publication**<br>
 - **Article:** Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
 
 **My contribution:** Software and data curation
@@ -61,7 +61,13 @@ Technical Reports<br>
 
 **Higher Secondary Education (+2), Science** (2014), D.A.V. College, Jawalakhel, Lalitpur, Higher Secondary Education Board, Nepal.<br>
 
+#### Training and Seminars
 
+- Digital Media & Artificial Intelligence (AI) Basic Training (E-Certificate), National Foundation for Development of Indigenous Nationalities (NFDIN), Government of Nepal, Sanepa, Lalitpur, Nepal (4–9 December 2026)
+- Mastering AI with Effective Prompt Engineering (2 hours), National Academy of Vocational Training (NAVT), Government of Nepal, Bhaisepati, Lalitpur, Nepal (17 November 2026)
+- Strategic Planning (Log Frame) and Conflict Management (6 days), Institute of Cultural Affairs (ICA), Nepal (19–25 August 2023)
+- Composting, Vermicomposting, and Rooftop Farming Management (1 day), Nature Conservation and Sustainable Development Society (NCDS), Kathmandu, Nepal (7 August 2018)
+- Diploma in Computer Course (6 months), NCDT Computer Institute, Rukum West, Nepal (15 February – 16 August 2010)
 
 ### 🏆 Awards and Grants
 - **NAST-KVDA Urban Ecosystem-based Adaptation (EbA) Research Grant**, Nepal Academy of Science and Technology (2025)
