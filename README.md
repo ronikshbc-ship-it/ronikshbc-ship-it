@@ -43,7 +43,8 @@ I am open to **research collaboration and PhD opportunities**.
 <p><i>Source: Parajuli et al. (2020), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</i></p>
 
 </details>
-Technical Reports<br>
+
+### 📚 **Technical Report**<br>
 
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Budhathoki, R., & Tiwari, S. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Bhimeshwor Municipality*. International Organization for Migration. [📄 View report (PDF)](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_Bhimeshwor.pdf)
 
