@@ -43,31 +43,14 @@ I am open to **research collaboration and PhD opportunities**.
 <p><i>Source: Parajuli et al. (2020), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</i></p>
 
 </details>
-- **Technical Report:**
--Pudasaini, U., Acharya, M., Mandal, K. A., Thapa Magar, N., **Budhathoki, R.**, & Tiwari, S. (2020). *Report on Identification and GIS Mapping of Open Spaces for Humanitarian Purposes in Bhimeshwor Municipality.* International Organization for Migration.
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on Identification and GIS Mapping of Open Spaces for Humanitarian Purposes in Gosainkunda Rural Municipality.* International Organization for Migration.
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on Identification and GIS Mapping of Open Spaces for Humanitarian Purposes in Neelakantha Municipality.* International Organization for Migration.
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, … Poudel, P. (2020). *Updated Report on 83 Open Spaces Identified for Humanitarian Purposes in Kathmandu Valley.* International Organization for Migration.
-
-
-**4. Environmental and Biodiversity Research**
-
-Environmental assessment, biodiversity documentation, forest biomass and carbon assessment.
 
 ### 🎓 Education
-
 **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
-- **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*
+- **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*<br>
 
-**Bachelor of Science in Environmental Science** (2020)<br>
-🏫Tri-Chandra Multiple Campus [🌐](https://trc.tu.edu.np/)<br>
-🎓 Tribhuvan University, Nepal [🌐](https://iost.tu.edu.np/))<br>
-📍  Ghantagar, Kathmandu, Nepal<br>
+**Bachelor of Science in Environmental Science** (2020),Tri-Chandra Multiple Campus, Ghantagar, Kathmandu, Tribhuvan University, Nepal.<br>
 
-**Higher Secondary Education (+2), Science** (2014)<br>
-🏫 D.AV. College [🌐](https://plustwo.davnepal.com/)<br>
-🎓 Higher Secondary Education Board, Nepal [🌐](https://neb.gov.np/)<br>
-📍  Sanothimi, Bhaktapur, Nepal<br>
+**Higher Secondary Education (+2), Science** (2014), D.A.V. College, Jawalakhel, Lalitpur, Higher Secondary Education Board, Nepal.<br>
 
 
 
