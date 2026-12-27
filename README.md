@@ -45,8 +45,6 @@ I am open to **research collaboration and PhD opportunities**.
 
 ### 🗺️ **Technical Reports (co-author)**<br>
 
-## 🗺️ Technical Reports (co-author)
-
 **My contribution:** ![Software](https://img.shields.io/badge/Software-2F65BB?style=flat-square) ![Data Curation](https://img.shields.io/badge/Data_Curation-2C675A?style=flat-square)
 
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., **Budhathoki, R.**, & Tiwari, S. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Bhimeshwor Municipality*. International Organization for Migration.  
@@ -60,6 +58,14 @@ I am open to **research collaboration and PhD opportunities**.
 
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration.  
   [👁️ View](https://publications.iom.int/books/updated-report-83-open-spaces-identified-humanitarian-purposes-kathmandu-valley) · [📄 PDF](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
+
+###💼 **Experience**<br>
+
+**Environmental and GIS Safeguard Officer** · National Consult Nepal (P) Ltd.  ![Jan–Jul 2025](https://img.shields.io/badge/Jan–Jul_2025-2F65BB?style=flat-square) Biodiversity assessment, GIS mapping and socio-economic surveys across five districts of Koshi Province<br>
+**Environmental GIS Officer** · Platform Engineering Consultancy ![Feb–Oct 2024](https://img.shields.io/badge/Feb–Oct_2024-66953F?style=flat-square)  Spatial analysis and mapping for IEE and EIA studies<br>
+**Field Enumerator** · Yachiyo Engineering Co., Ltd.   ![Aug–Sep 2023](https://img.shields.io/badge/Aug–Sep_2023-C94F29?style=flat-square) Solid waste survey in Lalitpur Metropolitan City<br>
+**Environmental Officer** · Rajdevi Engineering Consultant ![Jan–Jun 2023](https://img.shields.io/badge/Jan–Jun_2023-72259B?style=flat-square) Tree inventory and allometric equations for Lumbini Province<br>
+**GIS Officer** · NAXA Pvt. Ltd. ![Aug 2019 – Aug 2021](https://img.shields.io/badge/Aug_2019_–_Aug_2021-2C675A?style=flat-square) Hazard and risk maps, web GIS platforms and OpenStreetMap community mapping<br>
 
 ### 🎓 **Education**<br>
 - **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
