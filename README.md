@@ -15,7 +15,7 @@ My work focuses on applying geospatial technologies and environmental science to
 
 <p><b>Research and Assessment:</b> <picture><img alt="Flood and Disaster Risk Mapping" src="https://img.shields.io/badge/Flood_and_Disaster_Risk_Mapping-C62828?style=flat-square"></picture> <picture><img alt="IEE and EIA" src="https://img.shields.io/badge/IEE%2FEIA_Spatial_Analysis-00695C?style=flat-square"></picture> <picture><img alt="Forest Inventory" src="https://img.shields.io/badge/Forest_Inventory_and_Allometry-1B5E20?style=flat-square"></picture> <picture><img alt="Socio-economic Surveys" src="https://img.shields.io/badge/Socio--economic_Surveys-AD1457?style=flat-square"></picture> <picture><img alt="Technical Reporting" src="https://img.shields.io/badge/Technical_Reporting-455A64?style=flat-square"></picture></p>
 ### 📄 Publication<br>
-Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
+-Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
 
 **My contribution:** Software and data curation
 
