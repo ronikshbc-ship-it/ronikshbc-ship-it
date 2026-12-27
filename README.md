@@ -48,7 +48,7 @@ I am open to **research collaboration and PhD opportunities**.
 **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
 - **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*<br>
 
-**Bachelor of Science in Environmental Science** (2020),Tri-Chandra Multiple Campus, Ghantagar, Kathmandu, Tribhuvan University, Nepal.<br>
+**Bachelor of Science in Environmental Science** (2020), Tri-Chandra Multiple Campus, Ghantagar, Kathmandu, Tribhuvan University, Nepal.<br>
 
 **Higher Secondary Education (+2), Science** (2014), D.A.V. College, Jawalakhel, Lalitpur, Higher Secondary Education Board, Nepal.<br>
 
