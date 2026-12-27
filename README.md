@@ -43,15 +43,23 @@ I am open to **research collaboration and PhD opportunities**.
 
 </details>
 
-### 📚 **Technical Report**<br>
+### 🗺️ **Technical Reports (co-author)**<br>
 
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., **Budhathoki, R.**, & Tiwari, S. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Bhimeshwor Municipality*. International Organization for Migration. [📄 View report (PDF)](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_Bhimeshwor.pdf)
+## 🗺️ Technical Reports (co-author)
 
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Gosainkunda Rural Municipality*. International Organization for Migration. [📄 View report (PDF)](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_GosaikundaRuralMunicipality.pdf)
+**My contribution:** ![Software](https://img.shields.io/badge/Software-2F65BB?style=flat-square) ![Data Curation](https://img.shields.io/badge/Data_Curation-2C675A?style=flat-square)
 
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Neelakantha Municipality*. International Organization for Migration. [📄 View report](https://reliefweb.int/report/nepal/report-identification-and-geographical-information-system-gis-mapping-open-spaces-1)
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., **Budhathoki, R.**, & Tiwari, S. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Bhimeshwor Municipality*. International Organization for Migration.  
+  [👁️ View](https://reliefweb.int/report/nepal/report-identification-and-geographical-information-system-gis-mapping-open-spaces) · [📄 PDF](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_Bhimeshwor.pdf)
 
-- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration. [📄 View report (PDF)](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Gosainkunda Rural Municipality*. International Organization for Migration.  
+  [👁️ View](https://reliefweb.int/report/nepal/report-identification-and-geographical-information-system-gis-mapping-open-spaces-2) · [📄 PDF](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_GosaikundaRuralMunicipality.pdf)
+
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on identification and Geographical Information System (GIS) mapping of open spaces for humanitarian purposes in Neelakantha Municipality*. International Organization for Migration.  
+  [👁️ View](https://reliefweb.int/report/nepal/report-identification-and-geographical-information-system-gis-mapping-open-spaces-1) · [📄 PDF](https://nepal.iom.int/sites/g/files/tmzbdl1116/files/documents/OpenSpacesReport_of_Neelakantha.pdf)
+
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration.  
+  [👁️ View](https://publications.iom.int/books/updated-report-83-open-spaces-identified-humanitarian-purposes-kathmandu-valley) · [📄 PDF](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
 
 ### 🎓 **Education**<br>
 - **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
