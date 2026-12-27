@@ -1,3 +1,4 @@
+### **Hi I'm Roniksh B.C.**
 Welcome to my GitHub profile!
 
 I am an **Environmental Science and GIS Researcher** from Nepal with an MSc in Environmental Science and Management. I apply **GIS and remote sensing** to flood risk, disaster resilience, and environmental challenges to support sustainable development.
