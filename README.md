@@ -1,21 +1,15 @@
-# Hi, I'm Roniksh B.C.
-
-### Environmental Science & GIS Researcher | Nepal
-
 Welcome to my GitHub profile!
 
-I am an Environmental Science and GIS Researcher with an MSc in Environmental Science and Management from **Pokhara University, Nepal**.
+I am an **Environmental Science and GIS Researcher** from Nepal with an MSc in Environmental Science and Management. I apply **GIS and remote sensing** to flood risk, disaster resilience, and environmental challenges to support sustainable development.
+I am open to **research collaboration and PhD opportunities**.
 
-My work focuses on applying geospatial technologies and environmental science to understand environmental challenges and support sustainable development.
-### 🛠️ Skills and Tools
-
+### 🛠️ **Skills and Tools**
 <p><b>Software:</b> <picture><img alt="ArcGIS Desktop" src="https://img.shields.io/badge/ArcGIS_Desktop-1565C0?style=flat-square"></picture> <picture><img alt="QGIS" src="https://img.shields.io/badge/QGIS-589632?style=flat-square"></picture> <picture><img alt="HEC-RAS" src="https://img.shields.io/badge/HEC--RAS-0277BD?style=flat-square"></picture> <picture><img alt="Inkscape" src="https://img.shields.io/badge/Inkscape-333333?style=flat-square"></picture> <picture><img alt="iMovie" src="https://img.shields.io/badge/iMovie-6A1B9A?style=flat-square"></picture> <picture><img alt="OpenStreetMap" src="https://img.shields.io/badge/OpenStreetMap-2E7D32?style=flat-square"></picture></p>
-
 <p><b>GIS and Remote Sensing:</b> <picture><img alt="Image Classification" src="https://img.shields.io/badge/Supervised_and_Unsupervised_Classification-7B1FA2?style=flat-square"></picture> <picture><img alt="Digitization" src="https://img.shields.io/badge/Satellite_Image_Digitization-283593?style=flat-square"></picture> <picture><img alt="Cartography" src="https://img.shields.io/badge/Cartography-5D4037?style=flat-square"></picture> <picture><img alt="GPS and Drone Survey" src="https://img.shields.io/badge/GPS_and_Drone_Data_Collection-D84315?style=flat-square"></picture> <picture><img alt="Web and Mobile GIS" src="https://img.shields.io/badge/Web_and_Mobile_GIS-00838F?style=flat-square"></picture> <picture><img alt="Community Mapping" src="https://img.shields.io/badge/Community_Mapping-33691E?style=flat-square"></picture></p>
-
 <p><b>Research and Assessment:</b> <picture><img alt="Flood and Disaster Risk Mapping" src="https://img.shields.io/badge/Flood_and_Disaster_Risk_Mapping-C62828?style=flat-square"></picture> <picture><img alt="IEE and EIA" src="https://img.shields.io/badge/IEE%2FEIA_Spatial_Analysis-00695C?style=flat-square"></picture> <picture><img alt="Forest Inventory" src="https://img.shields.io/badge/Forest_Inventory_and_Allometry-1B5E20?style=flat-square"></picture> <picture><img alt="Socio-economic Surveys" src="https://img.shields.io/badge/Socio--economic_Surveys-AD1457?style=flat-square"></picture> <picture><img alt="Technical Reporting" src="https://img.shields.io/badge/Technical_Reporting-455A64?style=flat-square"></picture></p>
-### 📄 Publication<br>
--Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
+
+### 📚 Publication<br>
+- **Article:** Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
 
 **My contribution:** Software and data curation
 
@@ -49,20 +43,12 @@ My work focuses on applying geospatial technologies and environmental science to
 <p><i>Source: Parajuli et al. (2020), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</i></p>
 
 </details>
+- **Technical Report:**
+-Pudasaini, U., Acharya, M., Mandal, K. A., Thapa Magar, N., **Budhathoki, R.**, & Tiwari, S. (2020). *Report on Identification and GIS Mapping of Open Spaces for Humanitarian Purposes in Bhimeshwor Municipality.* International Organization for Migration.
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on Identification and GIS Mapping of Open Spaces for Humanitarian Purposes in Gosainkunda Rural Municipality.* International Organization for Migration.
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, & Neupane, M. (2020). *Report on Identification and GIS Mapping of Open Spaces for Humanitarian Purposes in Neelakantha Municipality.* International Organization for Migration.
+- Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, … Poudel, P. (2020). *Updated Report on 83 Open Spaces Identified for Humanitarian Purposes in Kathmandu Valley.* International Organization for Migration.
 
-### 📂 Research Projects
-
-**1. Bishnumati River Flood Hazard Management**
-
-GIS-based assessment of flood hazard, vulnerability and risk along the Bishnumati River Corridor, Kathmandu Valley, Nepal.
-
-**2. GIS and Remote Sensing Applications**
-
-Spatial analysis, satellite image interpretation and environmental mapping.
-
-**3. Watershed Analysis**
-
-Terrain analysis, drainage networks, DEM processing and watershed mapping.
 
 **4. Environmental and Biodiversity Research**
 
