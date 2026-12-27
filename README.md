@@ -56,11 +56,7 @@ Environmental assessment, biodiversity documentation, forest biomass and carbon 
 
 ### 🎓 Education
 
-**Master of Science in Environmental Science and Management** (2026)<br>
-🏫 School of Environmental Science and Management (SchEMS) [🌐](https://schems.edu.np)<br>
-🎓 Pokhara University, Nepal [🌐](https://pu.edu.np)<br>
-📍  Kritimarga-32, Koteshwor, Kathmandu, Nepal<br>
-
+**Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
 - **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*
 
 **Bachelor of Science in Environmental Science** (2020)<br>
