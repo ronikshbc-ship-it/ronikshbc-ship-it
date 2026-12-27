@@ -54,15 +54,15 @@ I am open to **research collaboration and PhD opportunities**.
 
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., Budhathoki, R., . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration. [📄 View report (PDF)](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
 
-### 🎓 Education
-**Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
+### 🎓 **Education**<br>
+- **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
 - **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*<br>
 
-**Bachelor of Science in Environmental Science** (2020), Tri-Chandra Multiple Campus, Ghantagar, Kathmandu, Tribhuvan University, Nepal.<br>
+- **Bachelor of Science in Environmental Science** (2020), Tri-Chandra Multiple Campus, Ghantagar, Kathmandu, Tribhuvan University, Nepal.<br>
 
-**Higher Secondary Education (+2), Science** (2014), D.A.V. College, Jawalakhel, Lalitpur, Higher Secondary Education Board, Nepal.<br>
+- **Higher Secondary Education (+2), Science** (2014), D.A.V. College, Jawalakhel, Lalitpur, Higher Secondary Education Board, Nepal.<br>
 
-#### Training and Seminars
+### ✍️ **Training and Seminars**<br>
 
 - Digital Media & Artificial Intelligence (AI) Basic Training (E-Certificate), National Foundation for Development of Indigenous Nationalities (NFDIN), Government of Nepal, Sanepa, Lalitpur, Nepal (4–9 December 2026)
 - Mastering AI with Effective Prompt Engineering (2 hours), National Academy of Vocational Training (NAVT), Government of Nepal, Bhaisepati, Lalitpur, Nepal (17 November 2026)
@@ -70,12 +70,23 @@ I am open to **research collaboration and PhD opportunities**.
 - Composting, Vermicomposting, and Rooftop Farming Management (1 day), Nature Conservation and Sustainable Development Society (NCDS), Kathmandu, Nepal (7 August 2018)
 - Diploma in Computer Course (6 months), NCDT Computer Institute, Rukum West, Nepal (15 February – 16 August 2010)
 
-### 🏆 Awards and Grants
-- **NAST-KVDA Urban Ecosystem-based Adaptation (EbA) Research Grant**, Nepal Academy of Science and Technology (2025)
-- **Merit-Based Higher Education Study Scholarship**, University Grants Commission, Nepal (2022)
-- **First Prize, Best Amateur Video Contest (wetland restoration)**, ENPROSC, Golden Gate College and Wildlife Conservation Nepal (2023)
-- **Certificate of Appreciation**, Tri-Chandra Multiple Campus (2019)
-- **Scholarships:** Student Financial Assistance Fund; Mahatma Gandhi Scholarship, Embassy of India; HSEB Open Merit (2012)
+### 🏆 **Awards and Achievements**<br>
+
+**Research Grant and Scholarships**
+
+- 🔬 NAST-KVDA Urban Ecosystem-based Adaptation (EbA) Research Grant, Nepal Academy of Science and Technology (NAST), 2025
+- 🎓 Merit-Based Higher Education Study Scholarship, University Grants Commission (UGC), Nepal, 2022
+- 🎓 Merit-Based Free Scholarship Program, Tribhuvan University, Nepal, 2015
+- 🎓 Student Financial Assistance Scholarship, Student Financial Assistance Fund, Nepal, 2012
+- 🎓 Mahatma Gandhi Scholarship, Embassy of India, Nepal, 2012
+- 🎓 Open Merit-Based HSEB Scholarship, Higher Secondary Education Board (HSEB), Nepal, 2012
+
+**Awards and Recognition**
+
+- 🥇 First Prize, Best Amateur Video Contest on the theme “It’s Time for Wetland Restoration,” organized by Environment Protection and Study Centre (ENPROSC), Golden Gate College, and Wildlife Conservation Nepal, 2023
+- 📜 Certificate of Appreciation for outstanding support and coordination during an academic field excursion, Department of Environmental Science, Tri-Chandra Multiple Campus, 2019
+- 🥈 Second Prize, District-Level Inter-Secondary School Essay Competition on World Food Day, District Agricultural Development Office, Rukum West, 2012
+- 🥇 First Prize, Best Listener Competition, Child Workers in Nepal Concerned Centre (CWIN), Rukum West, 2008
 
 ### 🌍 Academic and Professional Goals
 
