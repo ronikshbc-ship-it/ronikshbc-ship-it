@@ -83,9 +83,26 @@ Environmental assessment, biodiversity documentation, forest biomass and carbon 
 
 ### 🎓 Education
 
-**MSc in Environmental Science and Management**
+**Master of Science in Environmental Science and Management** (2026)
+[School of Environmental Science and Management(ScHEMs)](https://www.schems.edu.np/page/introduction) 
+Pokhara University, Nepal | CGPA: 3.56
 
-Pokhara University, Nepal.
+- **Thesis:** Application of GIS for Flood Hazard Management: A Study of the Bishnumati River Corridor, Kathmandu *(manuscript under peer review)*
+
+**Bachelor of Science in Environmental Science** (2020)
+Tribhuvan University, Nepal
+
+**Higher Secondary Education (+2), Science** (2014)
+
+**Higher Secondary Education Board** (2014)
+
+
+### 🏆 Awards and Grants
+- **NAST-KVDA Urban Ecosystem-based Adaptation (EbA) Research Grant**, Nepal Academy of Science and Technology (2025)
+- **Merit-Based Higher Education Study Scholarship**, University Grants Commission, Nepal (2022)
+- **First Prize, Best Amateur Video Contest (wetland restoration)**, ENPROSC, Golden Gate College and Wildlife Conservation Nepal (2023)
+- **Certificate of Appreciation**, Tri-Chandra Multiple Campus (2019)
+- **Scholarships:** Student Financial Assistance Fund; Mahatma Gandhi Scholarship, Embassy of India; HSEB Open Merit (2012)
 
 ### 🌍 Academic and Professional Goals
 
