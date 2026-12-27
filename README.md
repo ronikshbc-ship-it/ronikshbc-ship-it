@@ -88,6 +88,19 @@ I am open to **research collaboration and PhD opportunities**.
 - 🥈 Second Prize, District-Level Inter-Secondary School Essay Competition on World Food Day, District Agricultural Development Office, Rukum West, 2012
 - 🥇 First Prize, Best Listener Competition, Child Workers in Nepal Concerned Centre (CWIN), Rukum West, 2008
 
+### 🤝 **Volunteer Experience and Leadership**<br>
+
+- 👁️ **Volunteer**, Child Eye Care Camp, B.P. Eye Foundation, Maharajganj, Kathmandu, Nepal (25–26 [month] 2067 BS)  
+  Assisted with registering children, guided them through the camp process, and maintained orderly queues to manage participant flow.
+- 🐸 **District Representative**, Rukum West (one year)  
+  Supported citizen science initiatives, biodiversity documentation, and environmental awareness activities.
+
+#### 📜 **Participation**<br>
+
+- 🌍 “Rise for Climate” campaign promoting climate awareness and youth engagement, Nepalese Youth Climate Action (NYCA), 2018
+- ♻️ STEM Guinness World Record Attempt to create “The Dead Sea Map” using the highest number of plastic bags, STEM Foundation Nepal, 2018
+- 🔎 “Croaking Monsoon 2020: A Citizen Science Approach to Explore Diversity of Frogs in Nepal,” ENPROSC, CARON, GGIC, and WCN, 2020
+
 ### 🌍 Academic and Professional Goals
 
 Interested in international research collaboration and PhD opportunities in GIS, Remote Sensing, Flood Risk Assessment and Environmental Modelling.
