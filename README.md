@@ -1,6 +1,6 @@
-Hi, I'm Roniksh B.C. 👋
+# Hi, I'm Roniksh B.C. 👋
 
-### Environmental Science & GIS Researcher | Nepal 🇳🇵
+### Environmental Science & GIS Researcher | Nepal
 
 Welcome to my GitHub profile!
 
