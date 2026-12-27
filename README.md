@@ -59,13 +59,46 @@ I am open to **research collaboration and PhD opportunities**.
 - Pudasaini, U., Acharya, M., Mandal, A. K., Thapa Magar, N., Pariyar, Y. P., **Budhathoki, R.**, . . . Poudel, P. (2020). *Updated report on 83 open spaces identified for humanitarian purposes in Kathmandu Valley*. International Organization for Migration.  
   [👁️ View](https://publications.iom.int/books/updated-report-83-open-spaces-identified-humanitarian-purposes-kathmandu-valley) · [📄 PDF](https://publications.iom.int/system/files/pdf/open-spaces-of-kathmandu-valley.pdf)
 
-###💼 **Experience**<br>
+### 💼 **Work Experience**<br>
+#### **Environmental and GIS Safeguard Officer**, **National Consult Nepal (P) Ltd.** · Kathmandu · *15 Jan – 10 Jul 2025*
+**Main projects**<br>
+**1. Enhancing Capacity for Sustainable Management of Forests, Land and Biodiversity in the Eastern Hills (FLB Eastern Hills):** baseline update, `Client: MoTFE` `Funded: GEF` `Implemented: FAO`<br>
+**2. Allometric Equations (Volume and Biomass) for Nine Tree Species of Bagmati Province**, `Client: FRTC` `Funded: World Bank`<br>
+-Field surveys, GIS and spatial analysis, biomass sampling and allometric modelling, stakeholder coordination, QA/QC and project reporting.
+#### Environmental GIS Officer
+**Platform Engineering Consultancy Pvt. Ltd.** · Kathmandu · *4 Feb – 15 Oct 2024*
 
-**Environmental and GIS Safeguard Officer** · National Consult Nepal (P) Ltd.  ![Jan–Jul 2025](https://img.shields.io/badge/Jan–Jul_2025-2F65BB?style=flat-square) Biodiversity assessment, GIS mapping and socio-economic surveys across five districts of Koshi Province<br>
-**Environmental GIS Officer** · Platform Engineering Consultancy ![Feb–Oct 2024](https://img.shields.io/badge/Feb–Oct_2024-66953F?style=flat-square)  Spatial analysis and mapping for IEE and EIA studies<br>
-**Field Enumerator** · Yachiyo Engineering Co., Ltd.   ![Aug–Sep 2023](https://img.shields.io/badge/Aug–Sep_2023-C94F29?style=flat-square) Solid waste survey in Lalitpur Metropolitan City<br>
-**Environmental Officer** · Rajdevi Engineering Consultant ![Jan–Jun 2023](https://img.shields.io/badge/Jan–Jun_2023-72259B?style=flat-square) Tree inventory and allometric equations for Lumbini Province<br>
-**GIS Officer** · NAXA Pvt. Ltd. ![Aug 2019 – Aug 2021](https://img.shields.io/badge/Aug_2019_–_Aug_2021-2C675A?style=flat-square) Hazard and risk maps, web GIS platforms and OpenStreetMap community mapping<br>
+📌 **Main work:** GIS mapping for IEE, EIA and other environmental studies
+
+- Performed spatial analysis, mapping and database management in ArcGIS and QGIS
+- Prepared environmental maps, thematic layers and technical reports
+- Supported GPS field surveys, environmental planning and risk assessment
+
+### Field Enumerator
+**Yachiyo Engineering Co., Ltd.** · Lalitpur · *Aug – Sep 2023*
+
+📌 **Main project:** Solid Waste Management survey with Lalitpur Metropolitan City
+
+- Collected transfer station, dumping site and GPS point data
+- Worked with multidisciplinary teams to integrate municipal data and assist reporting
+
+### Environmental Officer
+**Rajdevi Engineering Consultant (P) Ltd.** · Kathmandu · *4 Jan – 9 Jun 2023*
+
+📌 **Main project:** Allometric Equations for Major Species of Lumbini Province, with FRTC Nepal
+
+- Carried out tree inventory, GIS mapping, data analysis and volumetric analysis of disc samples
+- Conducted socio-economic surveys, focus group discussions and KIIs
+- Facilitated environmental awareness programmes and monitored field safety
+
+### GIS Officer
+**NAXA Pvt. Ltd.** · Kathmandu · *Aug 2019 – Aug 2021*
+
+📌 **Main projects:** Humanitarian open space mapping; web and mobile GIS platforms; OpenStreetMap community mapping
+
+- Developed GIS databases and produced land use, slope, aspect, vulnerability and risk maps
+- Supported disaster management, health and tourism information systems for government and municipalities
+- Led OSM digitization and community mapping in remote districts
 
 ### 🎓 **Education**<br>
 - **Master of Science in Environmental Science and Management** (2026), School of Environmental Science and Management (SchEMS),Pokhara University, Nepal, 
