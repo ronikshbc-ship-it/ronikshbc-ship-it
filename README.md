@@ -7,25 +7,11 @@ Welcome to my GitHub profile!
 I am an Environmental Science and GIS Researcher with an MSc in Environmental Science and Management from **Pokhara University, Nepal**.
 
 My work focuses on applying geospatial technologies and environmental science to understand environmental challenges and support sustainable development.
+## Skill and Tools
+ArcGIS Pro QGIS Erdas Imagine Google Earth Engine python r MATLAB SPSS
+### 🔬 Research Interests and Skills
 
-### 🔬 Research Interests
-
-- Geographic Information Systems (GIS)
-- Remote Sensing and Satellite Image Analysis
-- Flood Hazard, Vulnerability and Risk Assessment
-- Environmental Modelling
-- Climate Change and Disaster Risk Reduction
-- Watershed and Hydrological Analysis
-- Land Use and Land Cover (LULC)
-
-### 🛠️ Technical Skills
-
-- **GIS:** ArcGIS, QGIS
-- **Spatial Analysis:** Overlay, Buffer, Weighted Overlay
-- **Terrain Analysis:** DEM, Slope, Flow Direction, Flow Accumulation
-- **Remote Sensing:** Satellite Image Analysis and LULC Mapping
-- **Field Data Collection:** GPS and SW Maps
-- **Environmental Research:** Environmental Assessment and Scientific Writing
+![GIS](https://img.shields.io/badge/GIS-2E7D32?style=flat-square) ![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-6A1B9A?style=flat-square) ![Flood Risk](https://img.shields.io/badge/Flood_Risk-0277BD?style=flat-square) ![Hydrology](https://img.shields.io/badge/Hydrology-00838F?style=flat-square) ![ArcGIS](https://img.shields.io/badge/ArcGIS-1565C0?style=flat-square) ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square)
 
 ### 📄 Publication
 Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **B.C., Roniksh**, Paul, J. D., Buytaert, W., & Vij, S. (2020). An open data and citizen science approach to building resilience to natural hazards in a data-scarce remote mountainous part of Nepal. *Sustainability, 12*(22), 9448. https://doi.org/10.3390/su12229448
@@ -95,9 +81,11 @@ Environmental assessment, biodiversity documentation, forest biomass and carbon 
 🎓 Tribhuvan University, Nepal [🌐](https://iost.tu.edu.np/))<br>
 📍  Ghantagar, Kathmandu, Nepal<br>
 
-**Higher Secondary Education (+2), Science** (2014)
+**Higher Secondary Education (+2), Science** (2014)<br>
+🏫 D.AV. College [🌐](https://plustwo.davnepal.com/)<br>
+🎓 Higher Secondary Education Board, Nepal [🌐](https://neb.gov.np/)<br>
+📍  Sanothimi, Bhaktapur, Nepal<br>
 
-**Higher Secondary Education Board** (2014)
 
 
 ### 🏆 Awards and Grants
