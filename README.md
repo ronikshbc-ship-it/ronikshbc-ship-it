@@ -32,11 +32,36 @@ Parajuli, B. P., Khadka, P., Baskota, P., Shakya, P., Liu, W., Pudasaini, U., **
 
 **My contribution:** Software and data curation
 
-<img width="3245" height="1759" alt="sustainability-12-09448-g003" src="https://github.com/user-attachments/assets/2de4032f-a7e0-4699-8284-abeda206522d" />
-<img width="3330" height="2336" alt="sustainability-12-09448-g005" src="https://github.com/user-attachments/assets/c1fbec9b-8818-48bf-b126-ec0f6045d495" />
-<img width="3259" height="2731" alt="sustainability-12-09448-g006a" src="https://github.com/user-attachments/assets/4e2fb86d-d8ad-484d-8730-bd16f1b53a22" />
-<img width="3251" height="3086" alt="sustainability-12-09448-g006b" src="https://github.com/user-attachments/assets/35877ccc-c8ea-417a-9192-e777287020b9" />
-<img width="3587" height="3430" alt="sustainability-12-09448-g001" src="https://github.com/user-attachments/assets/8b5eb46e-19c8-4add-86ae-ada62e2735a2" />
+<details>
+<summary>🗺️ Click to view maps and figures</summary>
+
+<table>
+  <tr>
+    <td align="center"><b>Study area</b><br>
+      <img width="400" alt="Study area map" src="https://github.com/user-attachments/assets/8b5eb46e-19c8-4add-86ae-ada62e2735a2" />
+    </td>
+    <td align="center"><b>Remote mapping in JOSM</b><br>
+      <img width="400" alt="Remote mapping in JOSM" src="https://github.com/user-attachments/assets/2de4032f-a7e0-4699-8284-abeda206522d" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Budhiganga Municipality, Bajura</b><br>
+      <img width="400" alt="Budhiganga Municipality map" src="https://github.com/user-attachments/assets/4e2fb86d-d8ad-484d-8730-bd16f1b53a22" />
+    </td>
+    <td align="center"><b>Bitthadchir Rural Municipality, Bajhang</b><br>
+      <img width="400" alt="Bitthadchir Rural Municipality map" src="https://github.com/user-attachments/assets/35877ccc-c8ea-417a-9192-e777287020b9" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><b>Initial map from fieldwork</b><br>
+      <img width="400" alt="Initial map from fieldwork" src="https://github.com/user-attachments/assets/c1fbec9b-8818-48bf-b126-ec0f6045d495" />
+    </td>
+  </tr>
+</table>
+
+<p><i>Source: Parajuli et al. (2020), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</i></p>
+
+</details>
 
 ### 📂 Research Projects
 
